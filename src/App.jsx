@@ -314,9 +314,9 @@ function App() {
         name: "Project Client",
         role: "Business Owner",
         text:
-          "Vibol is a dedicated developer who delivered our website on time with great quality and communication.",
+          "Jom Loy mes Bro.",
         avatar:
-          "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop",
+          "https://vibol18.github.io/mitchacademytwo/IMG_9467.JPG",
       },
       {
         name: "Team Lead",
